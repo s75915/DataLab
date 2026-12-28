@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">DataLab</string>
+    <string name="no_light_sensor">No light sensor</string>
+    <string name="lux_reading">%.0f lx</string>
+    <string name="dark_theme">Dark theme</string>
+    <string name="light_theme">Light theme</string>
+    <string name="waiting_for_reading">Waiting for a reading…</string>
+</resources>
